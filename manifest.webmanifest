@@ -1,0 +1,14 @@
+{
+  "name": "AURA — Visual Experience",
+  "short_name": "AURA",
+  "description": "Une expérience visuelle immersive pour accompagner ta musique.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#03040a",
+  "theme_color": "#03040a",
+  "icons": [
+    {"src":"./aura-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}
